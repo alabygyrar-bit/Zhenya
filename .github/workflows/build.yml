@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -q grafik-android.zip -d proj
+        run: unzip -q grafik-android-icon.zip -d proj
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
